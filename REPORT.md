@@ -57,9 +57,9 @@ Size of `raw/` and size of `processed/` in S3 (Calculate total size):
 The result of each query is in `results/`. One sentence on what each result tells you, and
 its Data scanned:
 
-- Query 1: [one sentence from results/q1.csv]. Data scanned: 6.27 KB.
-- Query 2: [one sentence from results/q2.csv]. Data scanned: 286.48 KB.
-- Query 3: [one sentence from results/q3.csv, for 2026-09-17]. Data scanned: 2.24 KB.
+- Query 1: It shows which five pickup zones earned the most revenue in September, together with their borough and number of trips, so these are the busiest, most valuable areas , Data scanned: 6.27 KB.
+- Query 2: It compares trips, total revenue and average fare for each payment type, showing which payment methods are used most and which bring in the most money. Data scanned: 286.48 KB.
+- Query 3:It shows, for 2026-09-17, the single busiest pickup hour in each borough, so it tells when demand peaks in each part of the city on that day. Data scanned: 2.24 KB.
 
 The experiment: Data scanned by the sum of fares over all trips, and by the same sum for
 your day only. Explain the difference: what did the job do that makes it possible, and how
